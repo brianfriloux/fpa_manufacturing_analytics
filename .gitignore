@@ -1,0 +1,27 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+
+# Generated output
+*.db
+*.sqlite
+
+# Excel temporary and recovery files
+~$*.xlsx
+~$*.xls
+*.tmp
+
+# Power BI temporary files
+.pbi/
+*.pbix.bak
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
